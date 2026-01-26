@@ -23,7 +23,7 @@ If you landed here from my resume, consider this GitHub as:
 
 # ⚙️ Tech Stack  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,java,linux,azure,aws,docker,git,github,mongodb,postgres" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,linux,azure,aws,docker,git,github,mongodb,postgres" />
 </p>
 
 ---
