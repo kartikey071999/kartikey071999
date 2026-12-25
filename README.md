@@ -15,6 +15,8 @@
 
 Hi! I'm Kartikey — I build **FastAPI backends**, **GenAI systems**, **agentic AI workflows**, and occasional chaotic experimental scripts that should not work but do.
 
+🔭 Lately: **LangGraph multi-agent systems** with ground-truth evaluation harnesses (rule accuracy 79.5% → 99.1%), **RAG pipelines**, and **Okta / OAuth2 auth** for AI platforms on Azure, as a GenAI Engineer at **EXL** (3+ years).
+
 If you landed here from my resume, consider this GitHub as:  
 **“The behind-the-scenes footage of Kartikey’s brain.”**
 
@@ -34,6 +36,24 @@ If you landed here from my resume, consider this GitHub as:
 ---
 
 ## 🤖 1. AI & LLM Playground
+
+### 🧠 **Cognitive Chat Control System**
+Stateful AI agents · Neo4j knowledge-graph memory · LLM triple extraction  
+📎 https://github.com/kartikey071999/Cognitive-Chat-Control-System
+
+---
+
+### 📚 **Model-Agnostic Document RAG System**
+Configurable RAG · dynamic LLM switching for cost, latency and reasoning quality  
+📎 https://github.com/kartikey071999/document-rag-system
+
+---
+
+### 📰 **Autonomous AI News Workflow Agent**
+Serverless · monitors, summarizes and distributes news with LLM relevance scoring  
+📎 https://github.com/kartikey071999/AI_Workflow_Agent
+
+---
 
 ### 🔥 **RAG Processing Hub**
 Python · FastAPI · Vector DBs · Gemini  
