@@ -28,6 +28,10 @@ If you landed here from my resume, consider this GitHub as:
   <img src="https://skillicons.dev/icons?i=python,fastapi,linux,azure,docker,git,github,mongodb,postgres" />
 </p>
 
+<p align="center">
+  <b>Also:</b> LangGraph · LangChain · RAG · Anthropic Claude · Azure OpenAI · Knowledge Graphs · pgvector · FAISS · Okta SSO / OAuth2 · AWS Lambda
+</p>
+
 ---
 
 # 🧭 Explore My GitHub 
@@ -122,6 +126,13 @@ Python OOP · base -10 representation
 ---
 
 # 🏆 Achievements  
+
+- 🌟 **Stellar Performance**, EXL Analytics (Q2 2026)
+- 🤝 **Best Team Performance**, EXL Service (2025)
+- 🚀 **Rising Star**, EXL (July 2024)
+- 🏅 **The Challenging Newcomer**, EXL Service (2024, client appreciation)
+- 🎓 **NPTEL Elite**, Distributed Systems (Top 5%) · **GenAI for Business Decision-Making**, IIM Mumbai (2025)
+
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=kartikey071999&theme=algolia&margin-w=10" />
 </p>
