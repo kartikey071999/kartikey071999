@@ -41,6 +41,20 @@ If you landed here from my resume, consider this GitHub as:
 
 ## 🤖 1. AI & LLM Playground
 
+### 🛰️ **AETHER: Local-First Multi-Agent Runtime** ⭐ flagship
+Python · 7 agents (ORCHESTR, SCOUT, ROGUE, FORGE, LEDGER, WARDEN, MUSE) · durable message bus · resource-aware scheduler · default-deny security · PostgreSQL  
+A Build chat turns a request into an objective that the agents research, review, build and verify. Foundation plus one verified end-to-end flow; still in progress.  
+📎 https://github.com/kartikey071999/AETHER
+
+---
+
+### 🎬 **YouTube Metadata Pipeline**
+Python · Groq LLM + rule-based logic · local video signal analysis · review-first publishing  
+Generates titles, descriptions, tags and hashtags for draft videos, writes a review file, then publishes the approved metadata.  
+📎 https://github.com/kartikey071999/youtube-metadata-pipeline
+
+---
+
 ### 🧠 **Cognitive Chat Control System**
 Stateful AI agents · Neo4j knowledge-graph memory · LLM triple extraction  
 📎 https://github.com/kartikey071999/Cognitive-Chat-Control-System
@@ -78,6 +92,18 @@ Scrapes → Cleans → Summarizes
 ---
 
 ## ⚙️ 2. Backend API Labs
+
+### 🏗️ **Architecture & Design Patterns Lab**
+TypeScript · Clean / Hexagonal Architecture · Factory, Strategy, Observer, State patterns in a production-style backend  
+📎 https://github.com/kartikey071999/design-patterns-lab
+
+---
+
+### 🗺️ **Smart Nearby Places Recommender**
+React · Vite · Google Maps + Places APIs · mood-based search with distance, rating and open-now filters  
+📎 https://github.com/kartikey071999/smart-nearby-places-public
+
+---
 
 ### 🧩 **API Test Lab**
 7 API types · Fake APIs · Mock Behaviors  
